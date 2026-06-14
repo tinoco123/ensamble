@@ -1,0 +1,25 @@
+[project]
+name = "ensamble"
+version = "0.1.0"
+description = "Ensamble software"
+requires-python = ">=3.12"
+dependencies = [
+    "django>=6.0.6",
+]
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.6.0",
+    "ruff>=0.15.17",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+extend-exclude = ["*/migrations/*"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "DJ", "C4", "SIM"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["apps", "config"]
