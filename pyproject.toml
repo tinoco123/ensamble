@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Ensamble software"
 requires-python = ">=3.12"
 dependencies = [
-    "django>=6.0.6",
+    "django>=6.0.7",
 ]
 
 [dependency-groups]
